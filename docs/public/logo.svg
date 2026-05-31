@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Obsidian Notes Demo logo">
+  <defs>
+    <linearGradient id="g" x1="12" x2="52" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M32 5 55 18v28L32 59 9 46V18L32 5Z"/>
+  <path fill="#fff" fill-opacity=".88" d="M22 18h15l8 8v20H22V18Zm14 3v7h7l-7-7Zm-8 15v3h14v-3H28Zm0-8v3h9v-3h-9Z"/>
+</svg>
